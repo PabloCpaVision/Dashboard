@@ -1,0 +1,5 @@
+{
+  "name": "REPSE Compliance DashboardV3.3",
+  "description": "An interactive dashboard to monitor REPSE compliance status for various documents. It features a traffic light system for quick visual assessment and allows filtering by client and invoice.",
+  "requestFramePermissions": []
+}
